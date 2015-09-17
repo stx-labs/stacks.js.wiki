@@ -133,6 +133,7 @@ sys.exit(0)
 
 * `delete_mutable( name, id, privatekey )`:  Takes the name of the user, the unchanging id for the data, and the private key, and will remove the mutable data and the mutable data JSON from ancillary storage and uncache the version.  Returns True if successful.
 
+**Examples**
 
 ## Storage Drivers 
 
