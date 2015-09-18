@@ -1,4 +1,4 @@
-# Getting started with Blockstore-client
+# Getting Started with Blockstore-client
 
 **NOTE:** This article is a stub.  It will be expanded upon soon.
 
